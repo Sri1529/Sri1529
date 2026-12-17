@@ -1,83 +1,89 @@
-# 👋 Hi, I'm Sri Hari
+# Hi, I'm Sri Hari Duraisamy 👋
 
-💻 Full Stack Developer | MERN + Microservices | 1.5+ Years Experience  
+**Full Stack Developer | Payment Gateways (Stripe & PayPal) | M.Sc. Software Engineering @ FH Erfurt, Germany**
 
-I build scalable, production-ready web applications with a strong focus on backend architecture, real-time systems, and cloud integrations.
-
----
-
-## 🚀 Tech Stack
-
-**Frontend**
-- React.js, Next.js, Redux, Material UI
-
-**Backend**
-- Node.js, TypeScript, Express.js, Prisma
-
-**Databases**
-- PostgreSQL, MySQL
-
-**Cloud & DevOps**
-- AWS (SES, SNS), Docker, GitHub, Netlify
-
-**Messaging & Systems**
-- RabbitMQ, Webhooks, Microservices Architecture
-
-**Security**
-- JWT, OAuth, MFA, Firebase Auth
+Full Stack Developer with 2.5+ years of production experience building scalable, secure web applications, payment gateway integrations, real-time systems, and transactional email infrastructure using React.js, Next.js, Node.js, TypeScript, Prisma, and PostgreSQL.
 
 ---
 
-## 💼 Professional Experience
+### 🛠️ Tech Stack
 
-🧑‍💻 Full Stack Developer @ Agenci Flow  
-📅 Aug 2023 – Mar 2026  
-
-- Built a **scalable agency platform** with invoicing & Stripe payments  
-- Developed **real-time chat system** using Socket.io  
-- Implemented **email automation** using AWS SES + SendGrid  
-- Designed **microservices with RabbitMQ & Docker**  
-- Built secure authentication (JWT + MFA)  
-- Developed full-stack apps using **React + Node + Prisma + PostgreSQL**
+- **Frontend:** React.js, Next.js, TypeScript, JavaScript, Redux, Material UI, HTML, CSS
+- **Backend & APIs:** Node.js, Express.js, NestJS, Prisma, TypeORM, REST APIs, Webhooks, Socket.io, Microservices
+- **Payment Gateways:** Stripe, PayPal (invoicing, billing, refunds, cancellations, webhook handling)
+- **Databases:** PostgreSQL, MySQL, Redis
+- **Messaging & Email:** RabbitMQ, Amazon SES, Amazon SNS, AWS EventBridge, SendGrid, SMTP Server Development (DKIM/SPF)
+- **DevOps & Security:** Docker, Git, GitHub, Netlify, Firebase, JWT, OAuth, MFA, RBAC
 
 ---
 
-## 📦 Featured Projects
+### 💼 Experience
 
-### 🧩 Flozy – Business Management Platform
-- Task management, scheduling & client collaboration  
-- Integrated Stripe & PayPal payments  
-- Role-based access system  
-
-### 🐞 Bubbly – Feedback & Bug Tracking Tool
-- Session tracking & screen capture  
-- Real-time feedback system  
-- Embeddable JS widget + dashboard  
-
-### 📧 Hapech – SMTP Mail Server
-- Custom SMTP server with webhook tracking  
-- RabbitMQ-based email queue system  
-- Implemented DKIM & SPF verification  
-- Dockerized microservices architecture  
-
-### 📊 Sales Dashboard
-- Internal operations dashboard  
-- APIs for profit tracking & automation  
-- Reduced manual workflow with real-time updates  
+**Full Stack Developer — Agenci Flow** *(Aug 2023 – Mar 2026)*
+- Built an agency platform with **Stripe payment gateway integrations**, invoicing, billing, refunds, cancellations, and real-time chat using Socket.io.
+- Automated transactional emails with **SendGrid** and **Amazon SES** using webhook-based delivery tracking.
+- Implemented secure authentication with **JWT** and **Multi-Factor Authentication (MFA)**.
+- Integrated **RabbitMQ** with **Docker** for email queueing and centralized error logging.
+- Developed UIs with **React.js & Material UI** and backend services with **Node.js, Prisma & PostgreSQL**, enforcing safe migrations via Git pre-commit hooks.
 
 ---
 
-## 🌱 Currently Learning
-- Cloud Architecture (AWS)
-- System Design & Scalability
+### 🚀 Featured Projects
+
+- **Flozy – Business Management Platform:** Collaborative workspace for task management, scheduling, and client communication with **Stripe & PayPal** payment gateways and role-based access control (RBAC).
+- **Bubbly – Feedback & Bug Reporting Tool:** Real-time feedback platform with session tracking, screen capture, an embeddable JavaScript widget, and an interactive developer dashboard.
+- **Hapech – SMTP Mail Server with Webhooks:** Lightweight containerized SMTP server with RabbitMQ queues, DKIM/SPF verification, JWT-secured APIs, and delivery analytics dashboard.
+- **Sales Dashboard – Support & Operations:** Internal dashboard for refunds, cancellations, profit calculation, and automated operational workflows.
+- **[Attendance & Salary SaaS](https://github.com/Sri1529/attendence_management):** Full-stack SaaS built with Next.js, NestJS, PostgreSQL, TypeORM, and Docker.
+- **[AI RAG Chatbot](https://github.com/Sri1529/chat_bot):** Full-stack AI chatbot with React, Express, Redis, Pinecone, Gemini, and Docker ([Live Demo](https://chat-bot-woad-tau.vercel.app)).
 
 ---
 
-## 🌐 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/sri-hari-duraisamy-17b755204/
-- 📧 Email: sriharid001@gmail.com
-- 🌍 Portfolio: https://portfolio-srihari.netlify.app/
+### 🎓 Education
+
+- **M.Sc. Software Engineering** — Fachhochschule Erfurt, Germany *(Oct 2026 – Apr 2028)*
+- **B.E. Computer Science** — Jansons Institute of Technology *(2019 – 2023, CGPA 8.45/10)*
 
 ---
 
-⭐ Always open to collaboration and opportunities!
+### 📫 Connect
+
+- **LinkedIn:** [linkedin.com/in/srihariduraisamy](https://www.linkedin.com/in/srihariduraisamy/)
+- **Portfolio:** [portfolio-srihari.netlify.app](https://portfolio-srihari.netlify.app/)
+- **Email:** sriharid001@gmail.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
