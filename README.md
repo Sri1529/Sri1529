@@ -46,6 +46,17 @@ Full Stack Developer with 2.5+ years of production experience building scalable,
 
 ---
 
+### 📈 GitHub Activity & Stats
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=Sri1529&theme=tokyonight&hide_border=true" alt="Sri1529 GitHub Streak" />
+</p>
+
+---
+
 ### 📫 Connect
 
 - **LinkedIn:** [linkedin.com/in/srihariduraisamy](https://www.linkedin.com/in/srihariduraisamy/)
